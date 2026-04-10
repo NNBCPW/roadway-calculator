@@ -319,4 +319,4 @@ else:
             st.write(f"**{k}** = {v:.2f}")
 
 st.markdown("---")
-st.caption("Built from your uploaded roadway formula sheet.")
+st.caption("Created by NN.")
